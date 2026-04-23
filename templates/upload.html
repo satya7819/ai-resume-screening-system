@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Screening</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🧠 AI Resume Screening System</h1>
+
+    <div class="card">
+
+        <form action="/upload-resume" method="post" enctype="multipart/form-data">
+            <br>
+            <label>Candidate Name</label>
+            <input type="text" name="name" placeholder="Candidate Name" required><br><br>
+
+
+            <label>Upload Resume</label>
+            <input type="file" name="resume" required><br>
+
+            <label>Job Description</label>
+            <textarea name="jd" placeholder="Enter Job Description" required></textarea>
+
+            <button type="submit">🚀 Upload & Analyze</button>
+
+        </form>
+
+        <br>
+
+        <a href="/dashboard" class="link-btn" style="text-decoration: none;">
+    📊 Go to Results Dashboard
+</a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
